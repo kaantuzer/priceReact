@@ -196,7 +196,7 @@ export default function ProjeTeklif() {
                 {/* Footer */}
                 <div className="bg-blue-600 text-white text-center py-4">
                     <p className="italic">
-                        Bu fiyatlar 3 ay geçerlidir.
+                        Bu fiyatlar 1 ay geçerlidir.
                         <br />
                         Teşekkürler.
                     </p>
